@@ -52,13 +52,3 @@ ESP -- "UDP 패킷 전송 (Port: 4210)" --> PC
 * **패킷 구조 (`SensorPacket`, `#pragma pack` 적용)**:
 * `id` (`int`): 센서 노드 식별자
 * `w`, `x`, `y`, `z` (`float`): 추출된 쿼터니언 값
-
-
-
-## 7. 주요 환경 설정 항목 (`include/Config.h`)
-
-* `WIFI_SSID`: "capstone_test"
-* `WIFI_PW`: "kim09309"
-* `UDP_ADDR`: "192.168.0.16" (데이터 수신 PC의 IP)
-* `UDP_PORT`: 4210
-* `DEVICE_ID`: 5
